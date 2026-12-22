@@ -1,0 +1,58 @@
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_cebe6c6d9561df::t_6f8175669edb9f 238-239,922-924,930-937,1649-1650
+  s_cebe6c6d9561df::t_e72d64baeaf968 1813-1817,1929-1945,1968-1970,1972,1979-1981,1983,2003-2006
+  s_cebe6c6d9561df::t_29763341073cbf 35,38,805,4497,5493
+  s_cebe6c6d9561df::t_2cfca794de662e 4065-4072,4074,4431-4433,4506-4508,4815-4817
+  s_cebe6c6d9561df::t_5abf5301a4beaa 817-820,825,829
+  s_cebe6c6d9561df::t_e521d4923ed9c1 1635,1639,1665,1699,1701,1703,1733,1735,1737,2058,2061,2070
+  s_cebe6c6d9561df::t_5655e8587d9fd7 36,688-691,693,697-698,707
+  s_cebe6c6d9561df::t_e6363aaa431715 31-34,37,956,1513,1623,1858,2699,2701,3153,3173,3209,3237,4873-4874,5492
+  s_cebe6c6d9561df::t_48eebca115614d 236-237,240,692,694-696,1374-1376,1413,5079-5082,5163-5166,5168
+  s_cebe6c6d9561df::t_c75ffaeefb9789 4113-4115
+  s_cebe6c6d9561df::t_3b7cd8b929a3cb 29-30,39,156-158,170-172,196-204,230-235,298,740-746,760,926-929,938-941,969-978,1018-1019,1086-1107,1124-1130,1358-1361,1471-1482,1484,1628-1630,1640-1648,1651-1663,1702,1713-1715,1727-1729,1736,2062-2069
+  s_cebe6c6d9561df::t_a5d5c2da029d04 1664
+deep_gemm/include/deep_gemm/scheduler/sm90_fp8_fp4_mega_moe.cuh
+  s_cebe6c6d9561df::t_80479b12e20750 19-20
+csrc/jit_kernels/heuristics/sm90_fp8_fp4_mega_moe.hpp
+  s_cebe6c6d9561df::t_bd3dc2c4c888f4 379-385,567,569
+  s_cebe6c6d9561df::t_b35ba5bbf64fe9 696
+  s_cebe6c6d9561df::t_82bfa6221b8dc4 608-611
+csrc/apis/sm90_fp8_fp4_mega.hpp
+  s_cebe6c6d9561df::t_9becd27a53d987 30,48-49,53,160,164,173,322-323,347,407,427
+  s_cebe6c6d9561df::t_f4d16f9ecedd04 197,275
+deep_gemm/include/deep_gemm/layout/sm90_fp8_fp4_mega_moe.cuh
+  s_cebe6c6d9561df::t_0b0ac513a90492 134-135,160-161,166-168,180,197,211,252,332
+  s_cebe6c6d9561df::t_e06c8db9901497 190-193
+csrc/jit_kernels/impls/sm90_fp8_fp4_mega_moe.hpp
+  s_cebe6c6d9561df::t_553cfce0438b6e 10,35-39,92-93,145,190-193,199,213-214,234-241,267,275-276,278,289,293,367-385,477,527-529
+csrc/torch_library_api.cpp
+  s_cebe6c6d9561df::t_699bdd25e36053 1114-1115,1117
+  s_cebe6c6d9561df::t_0e96986006f415 917-924,926-931,933-934,1140-1143,1172
+  s_cebe6c6d9561df::t_1f99309eee873d 831-916,935-953,1134-1139,1145-1150,1171,1173
+  s_cebe6c6d9561df::t_629357d64040a8 29,1112-1113,1116,1169-1170
+  s_67a1ba7dfc6e6c::t_eb009bf706fb07 1118,1151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c001699c1b855d79d2e39261e50f9ebc0896159b",
+  "prompts": {},
+  "sessions": {
+    "s_67a1ba7dfc6e6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a299ca-fd82-79a1-8d24-5be66797752c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Eric Wong <huangchun50@gmail.com>"
+    },
+    "s_cebe6c6d9561df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29821-ee12-76f1-aaee-53739ce9b18b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Eric Wong <huangchun50@gmail.com>"
+    }
+  }
+}
