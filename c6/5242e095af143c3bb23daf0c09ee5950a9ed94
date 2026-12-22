@@ -1,0 +1,59 @@
+csrc/torch_library_api.cpp
+  s_184c50b8b2f339::t_6e55c399d12bd9 834,837,844,848,866,888-889,927,930,946,949,1137,1139,1146,1152
+tests/test_sm90_shared_migration_reuse.py
+  s_184c50b8b2f339::t_110c1c3861f5a2 1-11,13-20,32-34,45-49,53-54,58-62,68-71,75-79,81-109,118-132,137-140,151-170,174-178,202-208,210-236
+  s_184c50b8b2f339::t_bcb5cea0eb2add 12,182-198
+  s_184c50b8b2f339::t_f20102216c469f 21-31,35-44,50-52,55-57,63-67,72-74,80,110-117,142-148,171-173,179-181,199-201,209
+  s_184c50b8b2f339::t_8172869637d837 133-136,141,149-150
+tests/test_sm90_shared_migration_layout.cpp
+  s_184c50b8b2f339::t_0e2a5b899812e9 1-78
+csrc/apis/sm90_fp8_fp4_mega.hpp
+  s_184c50b8b2f339::t_53e34b2d821c38 30-31,68,71,74,77,86,89,97,100,109-126,165,177-178,191,293-294,426-427
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  s_184c50b8b2f339::t_718012f070c9ad 158,297-313,317,353-371,389
+deep_gemm/mega/sm90_fp8_fp4.py
+  s_184c50b8b2f339::t_9408f96227eba9 65-70,73,83-84,87,91
+deep_gemm/mega/dynamic_migration.py
+  s_184c50b8b2f339::t_fa8e86375a3698 133,137-138
+deep_gemm/include/deep_gemm/layout/sm90_fp8_fp4_mega_moe.cuh
+  s_184c50b8b2f339::t_4889f783133c7f 388-390
+  s_184c50b8b2f339::t_9a60b245fa3c24 151-153,190-193,312-320,328-335,377-387,391-438
+  s_184c50b8b2f339::t_26e8e5d2c5f3f3 439-440
+csrc/jit_kernels/impls/sm90_fp8_fp4_mega_moe.hpp
+  s_184c50b8b2f339::t_2ca7940dde1f7d 37,191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c65242e095af143c3bb23daf0c09ee5950a9ed94",
+  "prompts": {},
+  "sessions": {
+    "s_184c50b8b2f339": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd5-dae8-72f1-9467-f7dbd09ea69f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Eric Wong <huangchun50@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e2a5b899812e9": 1,
+    "t_110c1c3861f5a2": 1,
+    "t_2ca7940dde1f7d": 1,
+    "t_4889f783133c7f": 1,
+    "t_4a3ca0394542e1": 1,
+    "t_53e34b2d821c38": 1,
+    "t_6e55c399d12bd9": 1,
+    "t_718012f070c9ad": 1,
+    "t_805aa12a583f9f": 1,
+    "t_8172869637d837": 1,
+    "t_9408f96227eba9": 1,
+    "t_9a60b245fa3c24": 1,
+    "t_bcb5cea0eb2add": 1,
+    "t_f20102216c469f": 1,
+    "t_f2b61bc81249a5": 1,
+    "t_fa8e86375a3698": 1,
+    "t_fad37bea444016": 1
+  }
+}
