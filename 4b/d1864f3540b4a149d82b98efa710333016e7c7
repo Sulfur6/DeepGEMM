@@ -1,0 +1,96 @@
+deep_gemm/include/deep_gemm/comm/dynamic_migration.cuh
+  s_cebe6c6d9561df::t_6f46a7f0969615 1-24,26-27,33-50,76-77,80-83,86-92,95-98,99-108,110-111,120-121,126-129,131-141,143-146,149-150,153-167,169-198,212-251,253-303
+  s_cebe6c6d9561df::t_0b1e15f3c258f8 25,28-32,51-54,56,57-75,78-79,84-85,93,112-119,122-125,199-211,252
+csrc/jit_kernels/impls/sm90_mega_moe_pre_dispatch.hpp
+  s_cebe6c6d9561df::t_187b526b7f2e18 52
+  s_cebe6c6d9561df::t_4a0e0265ef2bb0 7,37,41,56-62,81-82,133,136,155-156,160
+csrc/apis/sm90_dynamic_migration.hpp
+  s_cebe6c6d9561df::t_8c29a5d1d1c8c7 16,18-19,23,29,32-33,43-51,71,73
+  s_cebe6c6d9561df::t_cc07f05eb054af 1-15,17,20-22,24-28,30-31,34-40,42,52-70,72,74-78
+deep_gemm/include/deep_gemm/impls/sm90_mega_moe_pre_dispatch.cuh
+  s_cebe6c6d9561df::t_1bce4fd58d1894 10-13,16,18-21,36-40,103,122-127,129
+  s_cebe6c6d9561df::t_07b6f59290599e 41-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4bd1864f3540b4a149d82b98efa710333016e7c7",
+  "prompts": {},
+  "sessions": {
+    "s_67a1ba7dfc6e6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a299ca-fd82-79a1-8d24-5be66797752c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Eric Wong <huangchun50@gmail.com>"
+    },
+    "s_cebe6c6d9561df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29821-ee12-76f1-aaee-53739ce9b18b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Eric Wong <huangchun50@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04b1ce1305906f": 3,
+    "t_07b6f59290599e": 3,
+    "t_0b0ac513a90492": 1,
+    "t_0b1e15f3c258f8": 3,
+    "t_0e96986006f415": 2,
+    "t_187b526b7f2e18": 1,
+    "t_19008bfcdc5f06": 2,
+    "t_1bce4fd58d1894": 1,
+    "t_1ea6dd8cac4aef": 1,
+    "t_1f99309eee873d": 1,
+    "t_29763341073cbf": 1,
+    "t_2ca0204e7cf864": 1,
+    "t_2cfca794de662e": 2,
+    "t_3b7cd8b929a3cb": 1,
+    "t_473633ba0f77d7": 1,
+    "t_48eebca115614d": 4,
+    "t_4a0e0265ef2bb0": 1,
+    "t_4ea3978146d3a3": 1,
+    "t_553cfce0438b6e": 1,
+    "t_5655e8587d9fd7": 1,
+    "t_5abf5301a4beaa": 1,
+    "t_629357d64040a8": 1,
+    "t_65e350bc18bde7": 1,
+    "t_699bdd25e36053": 3,
+    "t_6cb9d688300acb": 1,
+    "t_6f46a7f0969615": 1,
+    "t_6f8175669edb9f": 3,
+    "t_7071c74369a80b": 1,
+    "t_722477e4c296b5": 1,
+    "t_80479b12e20750": 1,
+    "t_8236c113c3a956": 1,
+    "t_82bfa6221b8dc4": 3,
+    "t_88a958ce0fd93f": 3,
+    "t_8c29a5d1d1c8c7": 3,
+    "t_950ab8ebcefdfc": 3,
+    "t_9becd27a53d987": 1,
+    "t_9e552803e8e483": 3,
+    "t_9f5e0c3f033c8e": 1,
+    "t_a969d0094715da": 1,
+    "t_ac20876cb5b591": 1,
+    "t_acd733ad57fb37": 2,
+    "t_b35ba5bbf64fe9": 4,
+    "t_b5fe24081437d2": 1,
+    "t_bd3dc2c4c888f4": 1,
+    "t_c75ffaeefb9789": 2,
+    "t_c887ff715b95a7": 1,
+    "t_c93950eeaa63c5": 1,
+    "t_cc07f05eb054af": 1,
+    "t_dce7aea9fbdb61": 2,
+    "t_de839bfd78c627": 1,
+    "t_e06c8db9901497": 3,
+    "t_e235e578b24c73": 1,
+    "t_e521d4923ed9c1": 1,
+    "t_e6363aaa431715": 2,
+    "t_e72d64baeaf968": 2,
+    "t_f4d16f9ecedd04": 2,
+    "t_f4d754057400ee": 1
+  }
+}
