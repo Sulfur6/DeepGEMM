@@ -1,0 +1,14 @@
+deep_gemm/include/deep_gemm/impls/sm90_fp8_fp4_mega_moe.cuh
+  h_3ae6f6b96949db 652,654-658,750,878,1377,1487,1672,2473,2475,2927,2947,2983,3011,4257,4627-4628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "51d53f84ff80e87a76193a85a83043aa0ce9b032",
+  "prompts": {},
+  "humans": {
+    "h_3ae6f6b96949db": {
+      "author": "Eric Wong <huangchun50@gmail.com>"
+    }
+  }
+}
